@@ -1,4 +1,4 @@
-# Geospatial Analysis Mini Project
+# Geospatial Analytics Mini Project
 Select and combine two geospatial datasets that are of interest. Explore, visualize, and analyze the data to tell something about the area that we would not be able to determine from just one of these data sources alone.
 
 Goals:
